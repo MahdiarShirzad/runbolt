@@ -1,14 +1,15 @@
 import type { NodeExecutionStatus } from "@/lib/dashboard/execution-debug";
+import { StatusBadge } from "@/components/ui/status-badge";
 
 const STATUS_MAP: Record<
   NodeExecutionStatus,
-  { label: string; dot: string; text: string }
+  { runStatus: "success" | "failed" | "running" | "skipped" | "pending"; label: string }
 > = {
-  success: { label: "Succeeded", dot: "bg-ok", text: "text-ok" },
-  failed: { label: "Failed", dot: "bg-bad", text: "text-bad" },
-  running: { label: "Running", dot: "bg-volt blink", text: "text-volt" },
-  skipped: { label: "Skipped", dot: "bg-state-skipped", text: "text-faint" },
-  pending: { label: "Not executed", dot: "bg-state-idle", text: "text-faint" },
+  success: { runStatus: "success", label: "Succeeded" },
+  failed: { runStatus: "failed", label: "Failed" },
+  running: { runStatus: "running", label: "Running" },
+  skipped: { runStatus: "skipped", label: "Skipped" },
+  pending: { runStatus: "pending", label: "Not executed" },
 };
 
 export function nodeStatusLabel(status: NodeExecutionStatus): string {
@@ -23,13 +24,13 @@ export function NodeStatusBadge({
   status: NodeExecutionStatus;
   className?: string;
 }) {
-  const style = STATUS_MAP[status];
+  const mapped = STATUS_MAP[status];
   return (
-    <span
-      className={`inline-flex items-center gap-1.5 text-[12.5px] font-medium ${style.text} ${className}`}
-    >
-      <span className={`h-[7px] w-[7px] rounded-full ${style.dot}`} aria-hidden />
-      {style.label}
-    </span>
+    <StatusBadge
+      status={mapped.runStatus}
+      variant="inline"
+      label={mapped.label}
+      className={className}
+    />
   );
 }

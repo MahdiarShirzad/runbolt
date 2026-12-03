@@ -276,3 +276,30 @@ export function WebhookIcon(props: IconProps) {
     </svg>
   );
 }
+
+export function ShieldIcon(props: IconProps) {
+  return (
+    <svg {...base(props)}>
+      <path d="M12 2.8 4.5 6v5.4c0 4.4 3.1 8.2 7.5 9.8 4.4-1.6 7.5-5.4 7.5-9.8V6L12 2.8Z" />
+      <path d="m8.8 11.8 2.2 2.2 4.3-4.6" />
+    </svg>
+  );
+}
+
+export function KeyIcon(props: IconProps) {
+  return (
+    <svg {...base(props)}>
+      <circle cx="7.5" cy="15.5" r="3.5" />
+      <path d="m10.2 13 8.3-8.3M16 7.2l2.3 2.3M18.3 4.9l2.3 2.3" />
+    </svg>
+  );
+}
+
+export function TerminalIcon(props: IconProps) {
+  return (
+    <svg {...base(props)}>
+      <rect x="2.8" y="4.5" width="18.4" height="15" rx="2" />
+      <path d="m6.5 9 2.5 2.5L6.5 14M12 14h5" />
+    </svg>
+  );
+}

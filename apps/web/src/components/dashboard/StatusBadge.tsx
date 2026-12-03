@@ -1,24 +1,12 @@
 import type { ExecutionStatus, TriggerType, WorkflowStatus } from "@/lib/dashboard/types";
+import { StatusBadge as SharedStatusBadge } from "@/components/ui/status-badge";
 
-const executionStatus: Record<
-  ExecutionStatus,
-  { dot: string; text: string; label: string }
-> = {
-  success: { dot: "bg-ok", text: "text-ok", label: "Succeeded" },
-  failed: { dot: "bg-bad", text: "text-bad", label: "Failed" },
-  running: { dot: "bg-volt blink", text: "text-volt", label: "Running" },
-  queued: { dot: "bg-state-queued", text: "text-muted", label: "Queued" },
-  cancelled: { dot: "bg-state-cancelled", text: "text-muted", label: "Cancelled" },
-};
-
+/**
+ * Run-level status now renders through the single shared status primitive.
+ * Labels, colours and the running blink match the previous implementation.
+ */
 export function StatusBadge({ status }: { status: ExecutionStatus }) {
-  const style = executionStatus[status];
-  return (
-    <span className={`inline-flex items-center gap-1.5 text-[12.5px] font-medium ${style.text}`}>
-      <span className={`h-[7px] w-[7px] rounded-full ${style.dot}`} aria-hidden />
-      {style.label}
-    </span>
-  );
+  return <SharedStatusBadge status={status} variant="inline" />;
 }
 
 const workflowStatus: Record<WorkflowStatus, { dot: string; text: string; label: string }> = {

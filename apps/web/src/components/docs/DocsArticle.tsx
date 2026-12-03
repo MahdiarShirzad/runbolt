@@ -5,7 +5,7 @@ import {
   type DocContent,
   type ApiEndpointDoc,
 } from "@/content/docs/content";
-import { CodeBlock } from "./CodeBlock";
+import { CodeBlock } from "@/components/ui/code-block";
 import { Callout } from "./Callout";
 import { ScrollArea } from "../ui/ScrollArea";
 
