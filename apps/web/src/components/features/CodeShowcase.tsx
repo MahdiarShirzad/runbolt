@@ -1,7 +1,7 @@
 import { Reveal } from "../landing/Reveal";
 import { SectionHeader } from "../ui/kit";
 import { CopyButton } from "../ui/copy-button";
-import { roleClass, type Token, type TokenRole } from "../landing/CodeBlock";
+import { roleClass, type Token, type TokenRole } from "../ui/code-block";
 
 type Line = Token[];
 

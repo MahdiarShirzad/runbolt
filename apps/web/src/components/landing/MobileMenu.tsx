@@ -30,7 +30,7 @@ export function MobileMenu({
     <>
       <button
         type="button"
-        className="flex h-9 w-9 items-center justify-center rounded-md border border-line text-muted transition-colors hover:text-fg md:hidden"
+        className="flex h-9 w-9 items-center justify-center rounded-md border border-line text-muted transition-colors hover:text-fg lg:hidden"
         aria-expanded={open}
         aria-controls="mobile-menu"
         aria-label={open ? "Close menu" : "Open menu"}
@@ -42,7 +42,7 @@ export function MobileMenu({
       {open ? (
         <div
           id="mobile-menu"
-          className="absolute inset-x-0 top-full border-t border-line/70 bg-ink/95 backdrop-blur-md md:hidden"
+          className="absolute inset-x-0 top-full border-t border-line/70 bg-ink/95 backdrop-blur-md lg:hidden"
         >
           <ul className="space-y-1 px-5 py-4">
             {links.map((link) => {

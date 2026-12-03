@@ -24,7 +24,7 @@ export function DesktopNav({
   const pathname = usePathname();
 
   return (
-    <ul className="hidden items-center gap-1 md:flex">
+    <ul className="hidden items-center gap-1 lg:flex">
       {links.map((link) => {
         const active = isActivePath(pathname, link.href);
         return (

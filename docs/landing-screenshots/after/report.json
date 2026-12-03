@@ -1,0 +1,282 @@
+{
+  "bundle": {
+    "beforeBytes": 651039,
+    "beforeKB": 635.8,
+    "afterBytes": 647514,
+    "afterKB": 632.3,
+    "deltaBytes": -3525
+  },
+  "pages": [
+    {
+      "width": 375,
+      "metrics": {
+        "scrollWidth": 375,
+        "innerWidth": 375,
+        "overflow": false,
+        "h1Count": 1,
+        "landmarks": [
+          [
+            "header",
+            1
+          ],
+          [
+            "nav",
+            6
+          ],
+          [
+            "main",
+            1
+          ],
+          [
+            "footer",
+            1
+          ]
+        ],
+        "logoPreload": "/_next/image?url=%2Flogo.png&w=828&q=75 1x, /_next/image?url=%2Flogo.png&w=1920&q=75 2x",
+        "storyPinned": "none",
+        "storyInline": "block"
+      },
+      "errors": []
+    },
+    {
+      "width": 768,
+      "metrics": {
+        "scrollWidth": 768,
+        "innerWidth": 768,
+        "overflow": false,
+        "h1Count": 1,
+        "landmarks": [
+          [
+            "header",
+            1
+          ],
+          [
+            "nav",
+            6
+          ],
+          [
+            "main",
+            1
+          ],
+          [
+            "footer",
+            1
+          ]
+        ],
+        "logoPreload": "/_next/image?url=%2Flogo.png&w=828&q=75 1x, /_next/image?url=%2Flogo.png&w=1920&q=75 2x",
+        "storyPinned": "none",
+        "storyInline": "block"
+      },
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "metrics": {
+        "scrollWidth": 1024,
+        "innerWidth": 1024,
+        "overflow": false,
+        "h1Count": 1,
+        "landmarks": [
+          [
+            "header",
+            1
+          ],
+          [
+            "nav",
+            6
+          ],
+          [
+            "main",
+            1
+          ],
+          [
+            "footer",
+            1
+          ]
+        ],
+        "logoPreload": "/_next/image?url=%2Flogo.png&w=828&q=75 1x, /_next/image?url=%2Flogo.png&w=1920&q=75 2x",
+        "storyPinned": "block",
+        "storyInline": "none"
+      },
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "metrics": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "overflow": false,
+        "h1Count": 1,
+        "landmarks": [
+          [
+            "header",
+            1
+          ],
+          [
+            "nav",
+            6
+          ],
+          [
+            "main",
+            1
+          ],
+          [
+            "footer",
+            1
+          ]
+        ],
+        "logoPreload": "/_next/image?url=%2Flogo.png&w=828&q=75 1x, /_next/image?url=%2Flogo.png&w=1920&q=75 2x",
+        "storyPinned": "block",
+        "storyInline": "none"
+      },
+      "errors": []
+    },
+    {
+      "width": 1920,
+      "metrics": {
+        "scrollWidth": 1920,
+        "innerWidth": 1920,
+        "overflow": false,
+        "h1Count": 1,
+        "landmarks": [
+          [
+            "header",
+            1
+          ],
+          [
+            "nav",
+            6
+          ],
+          [
+            "main",
+            1
+          ],
+          [
+            "footer",
+            1
+          ]
+        ],
+        "logoPreload": "/_next/image?url=%2Flogo.png&w=828&q=75 1x, /_next/image?url=%2Flogo.png&w=1920&q=75 2x",
+        "storyPinned": "block",
+        "storyInline": "none"
+      },
+      "errors": []
+    }
+  ],
+  "checks": {
+    "rum": {
+      "cls": 0.00023293128654970757,
+      "lcp": {
+        "tag": "SPAN",
+        "text": "Design the graph."
+      }
+    },
+    "hero": {
+      "statuses": [
+        "Run complete. 5 steps in 3200 milliseconds.",
+        "Run complete. 5 steps in 3200 milliseconds.",
+        "Run complete. 5 steps in 3200 milliseconds.",
+        "Run in progress. Step 2 of 5.",
+        "Run in progress. Step 4 of 5."
+      ],
+      "retryStatus": "Run in progress. HTTP request failed with 502. Retry scheduled with exponential backoff.",
+      "retryPressed": "true",
+      "pausedStatus": "Run in progress. HTTP request failed with 502. Retry scheduled with exponential backoff.",
+      "pausedLater": "Run in progress. HTTP request failed with 502. Retry scheduled with exponential backoff.",
+      "consoleErrors": []
+    },
+    "story": {
+      "stages": [
+        {
+          "pinned": "order-fulfillment · v42draftGraph · editing5 nodesWebhook/hooks/ordersConditionpremium === truefalse → Transform · skippedHTTP requestPOST /chargesDatabaseorders · insertWorkerfulfillment.jobNode pale",
+          "progress": "Run progress01 / 03"
+        },
+        {
+          "pinned": "order-fulfillment · v42liveGraph · executing5 nodesWebhook/hooks/ordersokConditionpremium === trueokfalse → Transform · skippedHTTP requestPOST /chargesRunningDatabaseorders · insertQueuedWorkerfulfil",
+          "progress": "Run progress02 / 03"
+        },
+        {
+          "pinned": "order-fulfillment · v42completeGraph · traced5 nodesWebhook/hooks/ordersokConditionpremium === trueokfalse → Transform · skippedHTTP requestPOST /chargesokDatabaseorders · insertokWorkerfulfillment.jo",
+          "progress": "Run progress03 / 03"
+        }
+      ]
+    },
+    "tabs": {
+      "afterRight": {
+        "selected": [
+          "false",
+          "true",
+          "false"
+        ],
+        "tabindex": [
+          "-1",
+          "0",
+          "-1"
+        ],
+        "focused": "dx-tab-cli",
+        "visible": [
+          "dx-panel-cli"
+        ],
+        "activeLineAnimation": "code-line-in"
+      },
+      "afterEnd": {
+        "selected": [
+          "false",
+          "false",
+          "true"
+        ],
+        "focused": "dx-tab-rest",
+        "visible": [
+          "dx-panel-rest"
+        ]
+      }
+    },
+    "reduced": {
+      "storyPinned": "none",
+      "storyInline": "block",
+      "heroLineAnimation": "none",
+      "railFill": "matrix(1, 0, 0, 0.65, 0, 0)"
+    }
+  },
+  "screenshots": [
+    "landing-375.png",
+    "fold-375.png",
+    "mobile-positioning.png",
+    "mobile-story.png",
+    "mobile-features.png",
+    "mobile-nodes.png",
+    "mobile-developers.png",
+    "mobile-architecture.png",
+    "mobile-numbers.png",
+    "mobile-cta.png",
+    "mobile-footer.png",
+    "landing-768.png",
+    "fold-768.png",
+    "landing-1024.png",
+    "fold-1024.png",
+    "landing-1440.png",
+    "fold-1440.png",
+    "landing-1920.png",
+    "fold-1920.png",
+    "section-positioning.png",
+    "section-features.png",
+    "section-nodes.png",
+    "section-developers.png",
+    "section-architecture.png",
+    "section-numbers.png",
+    "section-cta.png",
+    "story-step-1.png",
+    "story-step-2.png",
+    "story-step-3.png",
+    "story-frames/frame-1.png",
+    "story-frames/frame-2.png",
+    "story-frames/frame-3.png",
+    "story-frames/frame-4.png",
+    "story-frames/frame-5.png",
+    "story-frames/frame-6.png",
+    "hero-retry.png",
+    "section-developers-typescript.png",
+    "section-footer.png",
+    "reduced-motion-story.png"
+  ]
+}

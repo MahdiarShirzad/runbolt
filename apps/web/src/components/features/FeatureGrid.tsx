@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { FeatureCard, type Feature } from "../landing/Features";
+import { FeatureCard, type Feature } from "./FeatureCard";
 import { Reveal } from "../landing/Reveal";
 import { SectionHeader } from "../ui/kit";
 import {
